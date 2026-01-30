@@ -1,0 +1,17 @@
+{
+    "name": "timesheet-bot",
+    "version": "0.1.0",
+    "private": true,
+    "type": "commonjs",
+    "scripts": {
+        "test:login": "npx playwright test tests/bamboohr-login.spec.js",
+        "test:timesheet": "npx playwright test tests/bamboohr-time-entry.spec.js",
+        "timesheet": "node scripts/run-timesheet.js"
+    },
+    "engines": {
+        "node": ">=18"
+    },
+    "devDependencies": {
+        "@playwright/test": "^1.58.0"
+    }
+}
